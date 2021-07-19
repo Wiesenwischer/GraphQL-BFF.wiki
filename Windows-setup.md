@@ -3,7 +3,7 @@ If you want to explore the code and debug the application to see it working, you
 
 You have to install at least VS 2019 (16.8 or later) and you can install the latest release from https://visualstudio.microsoft.com/vs/.
 
-### Open eShopOnContainers solution in Visual Studio
+### Open GraphQL-BFF solution in Visual Studio
 Open the solution: **GraphQL-BFF.sln**
 
 ### Build and run the application with F5 or Ctrl+F5
