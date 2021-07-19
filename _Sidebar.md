@@ -1,5 +1,5 @@
 ### GrapfQL-BFF
-* [Home](https://github.com/BadMadDev/GraphQL-BFF/wiki)
+* [Home](~)
 ### Getting started
 * Development setup
   * [Windows](Windows-setup)
